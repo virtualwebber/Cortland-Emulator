@@ -1,7 +1,8 @@
 # Cortland
 
-An Apple IIgs emulator for Windows, named after Apple's own code name for the IIgs. This page is for testers: it has the program
-and how to use it, not the source code.
+An Apple IIgs emulator for Windows, named after Apple's own code name for the IIgs. It was built from scratch, from hardware documentation and tests, and uses no code from existing emulators.
+
+It was primarily made to help isolate sound issues while converting the Roland MT-32 music of Sierra games for the IIgs.
 
 **It is very much a work in progress.** Things will be missing, wrong or change from one version to the next.
 
