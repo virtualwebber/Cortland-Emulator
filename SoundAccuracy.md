@@ -1,26 +1,26 @@
-# How Cortland's sound was matched to a real Apple IIgs
+# How Cortland's sound was matched to a real Apple IIGS
 
-On 27 December 2026 a real Apple IIgs was recorded and measured, and Cortland was changed to match it. This page explains what was
+On 27 December 2026 a real Apple IIGS was recorded and measured, and Cortland was changed to match it. This page explains what was
 found, in plain words first and with the exact numbers at the end.
 
-> **So far this is one machine: a ROM 01 IIgs,** recorded from a stereo card (Drew TDX) and from its own headphone socket. A ROM 03 is
+> **So far this is one machine: a ROM 01 IIGS,** recorded from a stereo card (Drew TDX) and from its own headphone socket. A ROM 03 is
 > still to be measured.
 
 These changes are in version 0.4.0.
 
 ## In short
 
-- The IIgs's sound chip plays up to 32 voices, each with its own volume from 0 to 255. Apple's manual says that number simply multiplies
+- The IIGS's sound chip plays up to 32 voices, each with its own volume from 0 to 255. Apple's manual says that number simply multiplies
   the sound. **On the real chip it doesn't: quiet notes are much quieter than the manual says.**
 - Cortland followed the manual, so its quiet notes were too loud. It now uses the volumes measured from the real machine.
-- Very small waves, one voice controlling another, and the sound of the IIgs's own headphone socket were measured too, and are now in Cortland.
+- Very small waves, one voice controlling another, and the sound of the IIGS's own headphone socket were measured too, and are now in Cortland.
 - As a test, the theme of Space Quest III was recorded from both. In its first 80 seconds they are normally within 0.3 dB of each other,
   second by second, on the left and on the right. That is too small a difference to hear.
 
 ## How it was measured
 
-1. A small test program on the IIgs plays a fixed list of tones, always with the same timing.
-2. The output of a stereo card, or of the IIgs's headphone socket, goes into a USB recording box on a PC.
+1. A small test program on the IIGS plays a fixed list of tones, always with the same timing.
+2. The output of a stereo card, or of the IIGS's headphone socket, goes into a USB recording box on a PC.
 3. A program on the PC finds each tone in the recording and measures only that tone's pitch, so hum and hiss hardly count.
 4. Everything is compared with one voice at full volume in the same recording, so the loudness of the card and the box doesn't matter.
 5. The volumes were measured twice, with one voice and with eight together. The two agree within 0.1 dB wherever the recording was clean.
@@ -34,7 +34,9 @@ The numbers come from these recordings, not from another emulator.
 
 How loud a voice is, compared with full volume. 6 dB down is half the signal; about 10 dB down *sounds* half as loud.
 
-| Volume | The manual | The real IIgs |
+![Loudness of one voice at each volume: the manual's line falls gently, the real IIGS's falls away steeply below about 64](images/sound-volume.svg)
+
+| Volume | The manual | The real IIGS |
 |---:|---:|---:|
 | 255 | 0 dB | 0 dB |
 | 192 | -2.5 dB | -2.9 dB |
@@ -49,7 +51,7 @@ You hear it in soft notes and at the end of a fade, which dies away sooner than 
 It has long been assumed that the volume is a plain multiplication. Ian Brumby is reported to have measured recently that it is not. We
 have not seen those figures, so we can't say how closely they match these, but both say the same thing: it is not linear.
 
-**In Cortland:** the measured volumes are used. "Sound like a real IIgs" in the Sound menu is on to begin with. Off gives the manual's plain volumes,
+**In Cortland:** the measured volumes are used. "Sound like a real IIGS" in the Sound menu is on to begin with. Off gives the manual's plain volumes,
 without the small-wave and headphone-socket effects below.
 
 ### One voice handing over to another
@@ -62,6 +64,8 @@ odd-numbered voice hands over to an even one, and none the other way. Apple's Te
 ### Very small waves are quieter still
 
 A sound stored as a very small wave loses more than its size and the volume table say, mostly at low volume. The extra loss:
+
+![Extra loss of very small waves at five volumes: it grows as the wave gets smaller and the volume lower](images/sound-small-waves.svg)
 
 | Wave height (127 is the largest) | Volume 255 | 128 | 64 | 48 | 32 |
 |---:|---:|---:|---:|---:|---:|
@@ -81,7 +85,8 @@ little else.
 
 ### One voice controlling another's volume (AM)
 
-An odd-numbered voice can be set to control the volume of the voice after it (1 controls 2, 7 controls 8). Its sound isn't heard; instead each
+An odd-numbered voice can be set to control the volume of the voice after it (1 controls 2, 7 controls 8). This is called AM, short for
+amplitude modulation. Done slowly, it is a tremolo; done fast, it changes the tone. The controlling voice's own sound isn't heard; instead each
 of its bytes becomes the other voice's volume, and follows the same measured volumes as above:
 
 | The controlling voice's byte | The next voice, against full volume |
@@ -100,11 +105,13 @@ of its bytes becomes the other voice's volume, and follows the same measured vol
 
 **In Cortland:** the same, normally within 0.1 dB, for slow and fast control waves.
 
-### The IIgs's own headphone socket
+### The IIGS's own headphone socket
 
 The socket is mono and has its own electronics after the sound chip. A stereo card bypasses them.
 
 **The volume setting** (0 to 15, as in the Control Panel) isn't even either. Each step does more towards the bottom, and 0 is not quite silent:
+
+![Loudness at the headphone socket for the IIGS's volume 0 to 15: small steps at the top, large ones at the bottom](images/sound-headphone-volume.svg)
 
 | Volume | Loudness | Volume | Loudness |
 |---:|---:|---:|---:|
@@ -118,6 +125,8 @@ The socket is mono and has its own electronics after the sound chip. A stereo ca
 | 8 | -6.8 dB | 0 | -51.4 dB |
 
 **Its tone** is softer than a stereo card's, as the highest notes are held back:
+
+![Loudness at the headphone socket for each pitch: level up to about 7,000 Hz, then falling steeply](images/sound-headphone-tone.svg)
 
 | Pitch | Loudness |
 |---:|---:|
@@ -146,11 +155,11 @@ card, but the volume setting and the old speaker still work there, which they do
 - **Stopping and starting.** A zero in the sound data stops a voice in every mode. Some modes then start again from the beginning, others
   carry on from where they were.
 - **Left and right.** Odd channels are on the left and even ones on the right.
-- **A stereo card isn't affected by the IIgs's volume setting**, and doesn't get the old Apple II speaker's sound. It takes the sound before both.
+- **A stereo card isn't affected by the IIGS's volume setting**, and doesn't get the old Apple II speaker's sound. It takes the sound before both.
 
 ## How close is it now?
 
-The same test, from the real IIgs and from Cortland. "Normally" is the middle value of all the differences; levels too quiet to measure are left out.
+The same test, from the real IIGS and from Cortland. "Normally" is the middle value of all the differences; levels too quiet to measure are left out.
 
 | What | Normally apart by |
 |---|---:|
@@ -167,13 +176,13 @@ The quietest small waves, close to the recording's noise, are further off: up to
 | What | Notes |
 |---|---|
 | ROM 03, and other ROM 01 machines | The same test on each. They may differ |
-| How long the sound chip's registers take to answer | Needs a new timing test on the IIgs |
+| How long the sound chip's registers take to answer | Needs a new timing test on the IIGS |
 | The speaker inside the case | Only the headphone socket and the card were recorded |
-| Distortion of very loud sound | Many voices at full volume distort a little inside the IIgs. Heard in the recording, not in Cortland |
+| Distortion of very loud sound | Many voices at full volume distort a little inside the IIGS. Heard in the recording, not in Cortland |
 
 ## The exact numbers
 
-For anyone writing IIgs software or an emulator. The output of a voice is
+For anyone writing IIGS software or an emulator. The output of a voice is
 
     (wave_byte - 128) * LEVEL[volume] / 65280
 
@@ -228,4 +237,4 @@ Also:
 - **Sharing a note between left and right:** splitting the volume number in two makes the note too quiet on the real chip. Choose two volumes whose
   *levels* in the table add up to the wanted one.
 
-Apple and Apple IIgs are trademarks of Apple Inc. Cortland has no connection with Apple.
+Apple and Apple IIGS are trademarks of Apple Inc. Cortland has no connection with Apple.

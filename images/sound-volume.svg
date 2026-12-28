@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" width="760" height="400" role="img" aria-label="Quiet notes are far quieter than the manual says" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">
+<title>Quiet notes are far quieter than the manual says</title><rect width="760" height="400" rx="8" fill="#ffffff"/>
+<text x="20" y="28" font-size="17" font-weight="600" fill="#191919">Quiet notes are far quieter than the manual says</text>
+<text x="20" y="49" fill="#666666">One voice's loudness, against full volume</text>
+<line x1="64" x2="610" y1="344.0" y2="344.0" stroke="#e6e6e6"/>
+<text x="56.0" y="348.0" text-anchor="end" fill="#666666">−60</text>
+<line x1="64" x2="610" y1="299.0" y2="299.0" stroke="#e6e6e6"/>
+<text x="56.0" y="303.0" text-anchor="end" fill="#666666">−50</text>
+<line x1="64" x2="610" y1="254.0" y2="254.0" stroke="#e6e6e6"/>
+<text x="56.0" y="258.0" text-anchor="end" fill="#666666">−40</text>
+<line x1="64" x2="610" y1="209.0" y2="209.0" stroke="#e6e6e6"/>
+<text x="56.0" y="213.0" text-anchor="end" fill="#666666">−30</text>
+<line x1="64" x2="610" y1="164.0" y2="164.0" stroke="#e6e6e6"/>
+<text x="56.0" y="168.0" text-anchor="end" fill="#666666">−20</text>
+<line x1="64" x2="610" y1="119.0" y2="119.0" stroke="#e6e6e6"/>
+<text x="56.0" y="123.0" text-anchor="end" fill="#666666">−10</text>
+<line x1="64" x2="610" y1="74.0" y2="74.0" stroke="#b5b5b5"/>
+<text x="56.0" y="78.0" text-anchor="end" fill="#666666">0</text>
+<text x="64.0" y="364.0" text-anchor="middle" fill="#666666">0</text>
+<text x="132.5" y="364.0" text-anchor="middle" fill="#666666">32</text>
+<text x="201.0" y="364.0" text-anchor="middle" fill="#666666">64</text>
+<text x="269.6" y="364.0" text-anchor="middle" fill="#666666">96</text>
+<text x="338.1" y="364.0" text-anchor="middle" fill="#666666">128</text>
+<text x="406.6" y="364.0" text-anchor="middle" fill="#666666">160</text>
+<text x="475.1" y="364.0" text-anchor="middle" fill="#666666">192</text>
+<text x="543.6" y="364.0" text-anchor="middle" fill="#666666">224</text>
+<text x="610.0" y="364.0" text-anchor="middle" fill="#666666">255</text>
+<text x="337.0" y="386.0" text-anchor="middle" fill="#666666">The voice's volume setting</text>
+<text x="18.0" y="209.0" text-anchor="middle" fill="#666666" transform="rotate(-90 18 209)">Loudness (dB)</text>
+<polyline points="610.0,74.0 543.6,79.0 475.1,85.2 406.6,92.0 338.1,101.0 303.8,106.0 269.6,112.2 235.3,119.5 201.0,128.0 183.9,133.4 166.8,139.2 149.6,146.4 132.5,155.0 124.0,160.4 115.4,166.2 106.8,173.4 98.3,182.4" fill="none" stroke="#f47230" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="610.0" cy="74.0" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="543.6" cy="79.0" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="475.1" cy="85.2" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="406.6" cy="92.0" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="338.1" cy="101.0" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="303.8" cy="106.0" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="269.6" cy="112.2" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="235.3" cy="119.5" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="201.0" cy="128.0" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="183.9" cy="133.4" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="166.8" cy="139.2" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="149.6" cy="146.4" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="132.5" cy="155.0" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="124.0" cy="160.4" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="115.4" cy="166.2" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="106.8" cy="173.4" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="98.3" cy="182.4" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<polyline points="610.0,74.0 543.6,79.8 475.1,87.0 406.6,95.6 338.1,106.8 303.8,113.2 269.6,121.7 235.3,132.5 201.0,146.4 183.9,156.3 166.8,168.5 149.6,186.1 132.5,211.7 124.0,233.8 115.4,263.0 106.8,303.0 98.3,335.0" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="610.0" cy="74.0" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="543.6" cy="79.8" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="475.1" cy="87.0" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="406.6" cy="95.6" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="338.1" cy="106.8" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="303.8" cy="113.2" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="269.6" cy="121.7" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="235.3" cy="132.5" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="201.0" cy="146.4" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="183.9" cy="156.3" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="166.8" cy="168.5" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="149.6" cy="186.1" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="132.5" cy="211.7" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="124.0" cy="233.8" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="115.4" cy="263.0" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="106.8" cy="303.0" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="98.3" cy="335.0" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<text x="142.5" y="225.7" text-anchor="start" fill="#191919">−30.6</text>
+<text x="130.5" y="143.0" text-anchor="end" fill="#191919">−18</text>
+<text x="211.0" y="160.4" text-anchor="start" fill="#191919">−16.1</text>
+<text x="199.0" y="116.0" text-anchor="end" fill="#191919">−12</text>
+<line x1="626" x2="644" y1="88" y2="88" stroke="#f47230" stroke-width="2"/>
+<text x="651.0" y="92.0" text-anchor="start" fill="#191919">The manual</text>
+<line x1="626" x2="644" y1="110" y2="110" stroke="#257de0" stroke-width="2"/>
+<text x="651.0" y="114.0" text-anchor="start" fill="#191919">The real IIGS</text>
+</svg>
